@@ -1,0 +1,1 @@
+from seasonal_decompose.seasonal_decompose import seasonal_decompose as seasonal_decompose
